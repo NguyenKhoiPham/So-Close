@@ -8,9 +8,13 @@
   },
   "id": "nkpham.so-close",
   "name": "So Close!",
-  "version": "v1.1.0",
+  "version": "v1.1.1",
   "developer": "nkpham",
   "description": "Cheers you on when you die close to the end.",
+  "links": {
+    "source": "https://github.com/NguyenKhoiPham/So-Close",
+    "community": "https://discord.gg/MvpYFzYsCz"
+  },
   "settings": {
     "enabled": {
       "type": "bool",
