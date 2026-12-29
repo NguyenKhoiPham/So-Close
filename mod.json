@@ -1,0 +1,29 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
+  "id": "nkpham.so-close",
+  "name": "So Close!",
+  "version": "v1.1.0",
+  "developer": "nkpham",
+  "description": "Cheers you on when you die close to the end.",
+  "settings": {
+    "enabled": {
+      "type": "bool",
+      "name": "Show Messages",
+      "default": true
+    },
+    "min-percent": {
+      "type": "int",
+      "name": "Minimum Percent",
+      "description": "Show a message when you die at or above this percent.",
+      "default": 90,
+      "min": 1,
+      "max": 99
+    }
+  }
+}
